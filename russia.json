@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "russia",
   "version": "RUv1",
-  "revision": 5,
+  "revision": 6,
   "remarks": "Россия",
   "defaultRoutingId": "all",
   "updateIntervalHours": 6,
@@ -10,12 +10,12 @@
   "sources": {
     "geoip": {
       "url": "https://github.com/runetfreedom/russia-v2ray-rules-dat/releases/latest/download/geoip.dat",
-      "fileName": "voxgate-russia-geoip.dat",
+      "fileName": "custom-geoip.dat",
       "updateIntervalHours": 168
     },
     "geosite": {
       "url": "https://github.com/runetfreedom/russia-v2ray-rules-dat/releases/latest/download/geosite.dat",
-      "fileName": "voxgate-russia-geosite.dat",
+      "fileName": "custom-geosite.dat",
       "updateIntervalHours": 168
     }
   },
@@ -31,7 +31,7 @@
           "enabled": true,
           "remarks": "Блокировка рекламы",
           "domain": [
-            "ext:voxgate-russia-geosite.dat:category-ads-all"
+            "ext:custom-geosite.dat:category-ads-all"
           ],
           "outboundTag": "block"
         },
@@ -40,7 +40,7 @@
           "enabled": true,
           "remarks": "Приватные сети напрямую",
           "ip": [
-            "ext:voxgate-russia-geoip.dat:private"
+            "ext:custom-geoip.dat:private"
           ],
           "outboundTag": "direct"
         },
@@ -49,7 +49,7 @@
           "enabled": true,
           "remarks": "Локальные домены напрямую",
           "domain": [
-            "ext:voxgate-russia-geosite.dat:private"
+            "ext:custom-geosite.dat:private"
           ],
           "outboundTag": "direct"
         }
@@ -75,7 +75,7 @@
           "enabled": true,
           "remarks": "Блокировка рекламы",
           "domain": [
-            "ext:voxgate-russia-geosite.dat:category-ads-all"
+            "ext:custom-geosite.dat:category-ads-all"
           ],
           "outboundTag": "block"
         },
@@ -84,7 +84,7 @@
           "enabled": true,
           "remarks": "Приватные сети напрямую",
           "ip": [
-            "ext:voxgate-russia-geoip.dat:private"
+            "ext:custom-geoip.dat:private"
           ],
           "outboundTag": "direct"
         },
@@ -93,7 +93,7 @@
           "enabled": true,
           "remarks": "Локальные домены напрямую",
           "domain": [
-            "ext:voxgate-russia-geosite.dat:private"
+            "ext:custom-geosite.dat:private"
           ],
           "outboundTag": "direct"
         },
@@ -102,7 +102,7 @@
           "enabled": true,
           "remarks": "Домены, доступные только из РФ, напрямую",
           "domain": [
-            "ext:voxgate-russia-geosite.dat:ru-available-only-inside"
+            "ext:custom-geosite.dat:ru-available-only-inside"
           ],
           "outboundTag": "direct"
         },
@@ -111,7 +111,7 @@
           "enabled": true,
           "remarks": "Российские IP напрямую",
           "ip": [
-            "ext:voxgate-russia-geoip.dat:ru"
+            "ext:custom-geoip.dat:ru"
           ],
           "outboundTag": "direct"
         }
@@ -137,7 +137,7 @@
           "enabled": true,
           "remarks": "Блокировка рекламы",
           "domain": [
-            "ext:voxgate-russia-geosite.dat:category-ads-all"
+            "ext:custom-geosite.dat:category-ads-all"
           ],
           "outboundTag": "block"
         },
@@ -146,7 +146,7 @@
           "enabled": true,
           "remarks": "Приватные сети напрямую",
           "ip": [
-            "ext:voxgate-russia-geoip.dat:private"
+            "ext:custom-geoip.dat:private"
           ],
           "outboundTag": "direct"
         },
@@ -155,7 +155,7 @@
           "enabled": true,
           "remarks": "Локальные домены напрямую",
           "domain": [
-            "ext:voxgate-russia-geosite.dat:private"
+            "ext:custom-geosite.dat:private"
           ],
           "outboundTag": "direct"
         },
@@ -184,7 +184,7 @@
           "enabled": true,
           "remarks": "Заблокированные IP через прокси",
           "ip": [
-            "ext:voxgate-russia-geoip.dat:ru-blocked"
+            "ext:custom-geoip.dat:ru-blocked"
           ],
           "balancerTag": "proxy_balancer_priority"
         },
@@ -193,7 +193,7 @@
           "enabled": true,
           "remarks": "Заблокированные домены через прокси",
           "domain": [
-            "ext:voxgate-russia-geosite.dat:ru-blocked"
+            "ext:custom-geosite.dat:ru-blocked"
           ],
           "balancerTag": "proxy_balancer_priority"
         }
