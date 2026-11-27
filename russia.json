@@ -5,7 +5,6 @@
   "revision": 2,
   "remarks": "Россия",
   "defaultRoutingId": "all",
-
   "sources": {
     "geoip": {
       "url": "https://github.com/runetfreedom/russia-v2ray-rules-dat/releases/latest/download/geoip.dat",
@@ -16,7 +15,6 @@
       "updateIntervalHours": 6
     }
   },
-
   "routingItems": [
     {
       "id": "all",
@@ -28,26 +26,31 @@
           "id": "block-ads",
           "enabled": true,
           "remarks": "Блокировка рекламы",
-          "domain": ["geosite:category-ads-all"],
+          "domain": [
+            "geosite:category-ads-all"
+          ],
           "outboundTag": "block"
         },
         {
           "id": "direct-private-ip",
           "enabled": true,
           "remarks": "Приватные сети напрямую",
-          "ip": ["geoip:private"],
+          "ip": [
+            "geoip:private"
+          ],
           "outboundTag": "direct"
         },
         {
           "id": "direct-private-domains",
           "enabled": true,
           "remarks": "Локальные домены напрямую",
-          "domain": ["geosite:private"],
+          "domain": [
+            "geosite:private"
+          ],
           "outboundTag": "direct"
         }
       ]
     },
-
     {
       "id": "all-except-ru",
       "remarks": "Всё, кроме РФ",
@@ -58,47 +61,58 @@
           "id": "direct-bittorrent",
           "enabled": true,
           "remarks": "BitTorrent напрямую",
-          "protocol": ["bittorrent"],
+          "protocol": [
+            "bittorrent"
+          ],
           "outboundTag": "direct"
         },
         {
           "id": "block-ads",
           "enabled": true,
           "remarks": "Блокировка рекламы",
-          "domain": ["geosite:category-ads-all"],
+          "domain": [
+            "geosite:category-ads-all"
+          ],
           "outboundTag": "block"
         },
         {
           "id": "direct-private-ip",
           "enabled": true,
           "remarks": "Приватные сети напрямую",
-          "ip": ["geoip:private"],
+          "ip": [
+            "geoip:private"
+          ],
           "outboundTag": "direct"
         },
         {
           "id": "direct-private-domains",
           "enabled": true,
           "remarks": "Локальные домены напрямую",
-          "domain": ["geosite:private"],
+          "domain": [
+            "geosite:private"
+          ],
           "outboundTag": "direct"
         },
         {
           "id": "direct-ru-only-domains",
           "enabled": true,
           "remarks": "Домены, доступные только из РФ, напрямую",
-          "domain": ["geosite:ru-available-only-inside"],
+          "domain": [
+            "geosite:ru-available-only-inside"
+          ],
           "outboundTag": "direct"
         },
         {
           "id": "direct-ru-ip",
           "enabled": true,
           "remarks": "Российские IP напрямую",
-          "ip": ["geoip:ru"],
+          "ip": [
+            "geoip:ru"
+          ],
           "outboundTag": "direct"
         }
       ]
     },
-
     {
       "id": "blocked",
       "remarks": "Заблокированное",
@@ -109,35 +123,48 @@
           "id": "direct-bittorrent",
           "enabled": true,
           "remarks": "BitTorrent напрямую",
-          "protocol": ["bittorrent"],
+          "protocol": [
+            "bittorrent"
+          ],
           "outboundTag": "direct"
         },
         {
           "id": "block-ads",
           "enabled": true,
           "remarks": "Блокировка рекламы",
-          "domain": ["geosite:category-ads-all"],
+          "domain": [
+            "geosite:category-ads-all"
+          ],
           "outboundTag": "block"
         },
         {
           "id": "direct-private-ip",
           "enabled": true,
           "remarks": "Приватные сети напрямую",
-          "ip": ["geoip:private"],
+          "ip": [
+            "geoip:private"
+          ],
           "outboundTag": "direct"
         },
         {
           "id": "direct-private-domains",
           "enabled": true,
           "remarks": "Локальные домены напрямую",
-          "domain": ["geosite:private"],
+          "domain": [
+            "geosite:private"
+          ],
           "outboundTag": "direct"
         },
         {
           "id": "proxy-public-dns-ip",
           "enabled": true,
           "remarks": "Публичные DNS-адреса через прокси",
-          "ip": ["1.0.0.1", "1.1.1.1", "8.8.8.8", "8.8.4.4"],
+          "ip": [
+            "1.0.0.1",
+            "1.1.1.1",
+            "8.8.8.8",
+            "8.8.4.4"
+          ],
           "balancerTag": "proxy_balancer_priority"
         },
         {
@@ -152,14 +179,18 @@
           "id": "proxy-ru-blocked-ip",
           "enabled": true,
           "remarks": "Заблокированные IP через прокси",
-          "ip": ["geoip:ru-blocked"],
+          "ip": [
+            "geoip:ru-blocked"
+          ],
           "balancerTag": "proxy_balancer_priority"
         },
         {
           "id": "proxy-ru-blocked-domains",
           "enabled": true,
           "remarks": "Заблокированные домены через прокси",
-          "domain": ["geosite:ru-blocked"],
+          "domain": [
+            "geosite:ru-blocked"
+          ],
           "balancerTag": "proxy_balancer_priority"
         }
       ]
