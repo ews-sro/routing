@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "russia",
   "version": "RUv1",
-  "revision": 1,
+  "revision": 2,
   "remarks": "Россия",
   "defaultRoutingId": "all",
 
@@ -22,7 +22,7 @@
       "id": "all",
       "remarks": "Всё",
       "domainStrategy": "AsIs",
-      "finalOutboundTag": "proxy",
+      "finalBalancerTag": "proxy_balancer_priority",
       "rules": [
         {
           "id": "block-ads",
@@ -52,7 +52,7 @@
       "id": "all-except-ru",
       "remarks": "Всё, кроме РФ",
       "domainStrategy": "IPOnDemand",
-      "finalOutboundTag": "proxy",
+      "finalBalancerTag": "proxy_balancer_priority",
       "rules": [
         {
           "id": "direct-bittorrent",
@@ -138,7 +138,7 @@
           "enabled": true,
           "remarks": "Публичные DNS-адреса через прокси",
           "ip": ["1.0.0.1", "1.1.1.1", "8.8.8.8", "8.8.4.4"],
-          "outboundTag": "proxy"
+          "balancerTag": "proxy_balancer_priority"
         },
         {
           "id": "proxy-high-udp-ports",
@@ -146,21 +146,21 @@
           "remarks": "UDP-порты 50000–65535 через прокси",
           "network": "udp",
           "port": "50000-65535",
-          "outboundTag": "proxy"
+          "balancerTag": "proxy_balancer_priority"
         },
         {
           "id": "proxy-ru-blocked-ip",
           "enabled": true,
           "remarks": "Заблокированные IP через прокси",
           "ip": ["geoip:ru-blocked"],
-          "outboundTag": "proxy"
+          "balancerTag": "proxy_balancer_priority"
         },
         {
           "id": "proxy-ru-blocked-domains",
           "enabled": true,
           "remarks": "Заблокированные домены через прокси",
           "domain": ["geosite:ru-blocked"],
-          "outboundTag": "proxy"
+          "balancerTag": "proxy_balancer_priority"
         }
       ]
     }
